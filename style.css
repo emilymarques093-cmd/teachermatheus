@@ -1,0 +1,326 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fdfdfd;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* ================= TOPO ================= */
+
+.topo {
+    background-image: url("fundo.jpeg");
+    background-size: cover;
+    background-position: center;
+    min-height: 75vh;
+
+    display: flex;
+    align-items: flex-end;
+
+    padding: 30px 20px 60px 20px;
+    position: relative;
+}
+
+.topo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(255, 87, 34, 0.85),
+        rgba(255, 193, 7, 0.35)
+    );
+}
+
+.topo-conteudo {
+    position: relative;
+    color: white;
+}
+
+.topo h1 {
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.topo p {
+    font-size: 16px;
+    margin-top: 6px;
+}
+
+/* ================= SEÇÕES ================= */
+
+.secao {
+    padding: 50px 22px;
+    animation: fadeIn 0.6s ease both;
+}
+
+.secao h2 {
+    font-size: 24px;
+    margin-bottom: 16px;
+    color: #ff5722;
+}
+
+.secao p {
+    font-size: 16px;
+}
+
+/* Fundo leve destaque */
+.destaque {
+    background-color: #fff8f2;
+}
+
+/* ================= CARDS ================= */
+
+.card {
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 18px;
+    margin-bottom: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 26px rgba(0,0,0,0.12);
+}
+
+/* ================= DEPOIMENTOS ================= */
+
+.depoimentos {
+    background-color: #fdfdfd;
+}
+
+.depoimento {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.depoimento:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+.depoimento p {
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+.depoimento span {
+    font-size: 14px;
+    color: #777;
+}
+
+/* ================= CARROSSEL ================= */
+
+.carrossel {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 10px;
+}
+
+.carrossel img {
+    width: 85%;
+    max-width: 280px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    scroll-snap-align: center;
+    flex-shrink: 0;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.carrossel img:active {
+    transform: scale(0.97);
+}
+
+/* ================= FAQ ================= */
+
+.faq details {
+    background: #ffffff;
+    padding: 16px;
+    border-radius: 14px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+}
+
+.faq summary {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ================= PROCESSO ================= */
+
+.processo {
+    background-color: #ffffff;
+}
+
+.passo {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.passo:hover {
+    transform: translateY(-3px);
+}
+
+.numero {
+    min-width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, #ff5722, #ff9800);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.passo h3 {
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.passo p {
+    font-size: 15px;
+    color: #555;
+}
+
+/* ================= SELOS ================= */
+
+.selos {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    text-align: center;
+}
+
+.selo {
+    background-color: #fff8f2;
+    padding: 18px 12px;
+    border-radius: 18px;
+    flex: 1;
+    font-size: 14px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.selo:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.1);
+}
+
+.selo strong {
+    display: block;
+    font-size: 15px;
+    margin-top: 6px;
+}
+
+/* ================= REDES ================= */
+
+.redes {
+    text-align: center;
+}
+
+.links-redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.links-redes a {
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #ff5722, #ff9800);
+    color: white;
+    transition: 0.3s ease;
+}
+
+.links-redes a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.15);
+}
+
+/* ================= RODAPÉ ================= */
+
+.rodape {
+    background-color: #f5f5f5;
+    color: #666;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 14px;
+}
+
+/* ================= DIVISOR ================= */
+
+.divisor {
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff5722, #ff9800);
+    border-radius: 10px;
+    margin: 30px auto;
+}
+
+/* ================= IDIOMAS ================= */
+
+.idiomas {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 16px 0 30px 0;
+}
+
+.idiomas a {
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: #f1f1f1;
+    color: #333;
+    transition: 0.3s ease;
+}
+
+.idiomas a.ativo {
+    background: linear-gradient(135deg, #ff5722, #ff9800);
+    color: white;
+}
+
+/* ================= ANIMAÇÃO ================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
